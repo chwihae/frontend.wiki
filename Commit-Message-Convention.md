@@ -6,6 +6,5 @@
 * rename : 네이밍 변경
 * remove : 파일 삭제
 * style : 코드 포맷 변경, 세미 콜론 누락, 코드 수정이 없는 경우
-* chore : 빌드 부분 혹은 패키지 매니저 수정사항
-* conf : config 수정
+* chore : 빌드 부분 혹은 패키지 매니저, config 수정
 * docs : 문서 작성
