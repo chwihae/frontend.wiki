@@ -2,7 +2,7 @@
 
 * feat : 새로운 기능 추가
 * fix : 버그 수정
-* refact : 코드 리팩토링
+* refactor : 코드 리팩토링
 * rename : 네이밍 변경
 * remove : 파일 삭제
 * style : 코드 포맷 변경, 세미 콜론 누락, 오타수정
