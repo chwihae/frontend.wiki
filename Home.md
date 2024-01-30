@@ -1,3 +1,5 @@
+## 주요기능
+
 ### 1. 메인홈 페이지
 
 ![스크린샷 2023-10-13 오후 5 34 49](https://github.com/chwihae/frontend/assets/90189513/36e7b2a0-13ad-42c2-ba37-f3eedf764e22)
